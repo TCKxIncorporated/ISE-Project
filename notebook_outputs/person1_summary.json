@@ -1,0 +1,16 @@
+{
+    "dataset_file": "datasets/PJME_hourly.csv",
+    "target_column": "PJME_MW",
+    "start_datetime": "2002-01-01 01:00:00",
+    "end_datetime": "2018-08-03 00:00:00",
+    "num_rows": 145392,
+    "train_rows": 116313,
+    "test_rows": 29079,
+    "test_ratio": 0.2,
+    "missing_values_after_cleaning": 0,
+    "num_flagged_outliers_iqr": 3460,
+    "adf_level_p_value": 0.0,
+    "kpss_level_p_value": 0.01,
+    "adf_diff1_p_value": 0.0,
+    "kpss_diff1_p_value": 0.1
+}

@@ -1,0 +1,13 @@
+{
+    "test_name": "ADF",
+    "test_statistic": -53.90792303563309,
+    "p_value": 0.0,
+    "used_lags": 75,
+    "n_obs": 145315,
+    "critical_values": {
+        "1%": -3.4303950016551514,
+        "5%": -2.8615598900948878,
+        "10%": -2.566780586789598
+    },
+    "interpretation": "Stationary (reject H0)"
+}

@@ -1,0 +1,13 @@
+{
+    "test_name": "KPSS",
+    "test_statistic": 1.3026610551312172,
+    "p_value": 0.01,
+    "used_lags": 171,
+    "critical_values": {
+        "10%": 0.347,
+        "5%": 0.463,
+        "2.5%": 0.574,
+        "1%": 0.739
+    },
+    "interpretation": "Non-stationary (reject H0)"
+}
